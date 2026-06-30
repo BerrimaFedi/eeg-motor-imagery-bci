@@ -39,16 +39,6 @@ pip install -r requirements.txt
 
 Then open the notebooks in order (01 → 05). The first run will automatically download the EEGBCI dataset via MNE.
 
-## Results
-
-| Model | Accuracy | F1-score | AUC-ROC |
-|-------|----------|----------|---------|
-| CSP + LDA (original) | — | — | — |
-| CSP + LDA (augmented) | — | — | — |
-| SVM-RBF (original) | — | — | — |
-| SVM-RBF (augmented) | — | — | — |
-
-> Results will populate after running notebook 05.
 
 ## Requirements
 
